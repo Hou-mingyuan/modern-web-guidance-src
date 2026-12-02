@@ -2684,7 +2684,8 @@
       "description": "Build a scrollable list of elements (e.g. a carousel of images or a chat conversation thread) that can be displayed with a particular element scrolled into view on the initial render.",
       "features": [
         "scroll-initial-target",
-        "scroll-into-view"
+        "scroll-into-view",
+        "focusgroup"
       ],
       "demos": [
         {
@@ -3392,7 +3393,7 @@
         "text-decoration",
         "text-decoration-skip-ink",
         "text-decoration-skip-ink-all",
-        "tmp-text-decoration-inset",
+        "text-decoration-inset",
         "text-decoration-skip-spaces",
         "background-clip-border-area",
         "border-shape",
@@ -3867,6 +3868,7 @@
     "temporal",
     "text-box",
     "text-decoration",
+    "text-decoration-inset",
     "text-decoration-skip-ink",
     "text-decoration-skip-ink-all",
     "text-decoration-skip-spaces",
@@ -3879,7 +3881,6 @@
     "tmp-customizable-select-listbox",
     "tmp-email-verification",
     "tmp-long-animation-frames-style-layout",
-    "tmp-text-decoration-inset",
     "tmp-webcrypto-modern-algos",
     "toggleevent-source",
     "top-level-await",
