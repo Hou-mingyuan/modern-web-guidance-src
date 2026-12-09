@@ -2378,28 +2378,6 @@
       ]
     },
     {
-      "id": "interest-triggered-tooltips",
-      "category": "ui-behaviors",
-      "title": "Show a tooltip when hovering",
-      "description": "Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click.",
-      "features": [
-        "interest-invokers",
-        "popover",
-        "popover-hint",
-        "anchor-positioning"
-      ],
-      "demos": [
-        {
-          "id": "demo",
-          "path": "guides/ui-behaviors/interest-triggered-tooltips/demo.html"
-        },
-        {
-          "id": "negative-demo",
-          "path": "guides/ui-behaviors/interest-triggered-tooltips/negative-demo.html"
-        }
-      ]
-    },
-    {
       "id": "light-dismiss-a-dialog",
       "category": "ui-behaviors",
       "title": "Light-Dismiss a Dialog",
@@ -3193,6 +3171,35 @@
       ]
     },
     {
+      "id": "skeleton",
+      "category": "ui-components",
+      "title": "Skeleton loading pattern",
+      "description": "Build skeleton placeholders from existing semantic content using one loading hook and border-shape, so loading states reserve space and reduce layout shifts.",
+      "features": [
+        "border-shape",
+        "color-mix",
+        "prefers-reduced-motion",
+        "inert",
+        "cap",
+        "function",
+        "lh",
+        "line-clamp",
+        "user-select",
+        "forced-colors",
+        "aspect-ratio",
+        "object-position",
+        "has",
+        "where",
+        "shape-function"
+      ],
+      "demos": [
+        {
+          "id": "demo",
+          "path": "guides/ui-components/skeleton/demo.html"
+        }
+      ]
+    },
+    {
       "id": "spinner",
       "category": "ui-components",
       "title": "Loading spinner",
@@ -3274,6 +3281,28 @@
         {
           "id": "demo",
           "path": "guides/ui-components/toolbar/demo.html"
+        }
+      ]
+    },
+    {
+      "id": "tooltip",
+      "category": "ui-components",
+      "title": "Show a tooltip when hovering",
+      "description": "Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click.",
+      "features": [
+        "interest-invokers",
+        "popover",
+        "popover-hint",
+        "anchor-positioning"
+      ],
+      "demos": [
+        {
+          "id": "demo",
+          "path": "guides/ui-components/tooltip/demo.html"
+        },
+        {
+          "id": "negative-demo",
+          "path": "guides/ui-components/tooltip/negative-demo.html"
         }
       ]
     },
@@ -3448,6 +3477,26 @@
         {
           "id": "negative-demo",
           "path": "guides/visual-design/dark-mode/negative-demo.html"
+        }
+      ]
+    },
+    {
+      "id": "element-shape",
+      "category": "visual-design",
+      "title": "Shape elements with CSS",
+      "description": "Use CSS to shape elements with border radius, corner geometry, and custom outlines, or to clip and mask content.",
+      "features": [
+        "border-shape",
+        "corner-shape",
+        "border-radius",
+        "shapes-polygon-round",
+        "clip-path",
+        "shape-function"
+      ],
+      "demos": [
+        {
+          "id": "demo",
+          "path": "guides/visual-design/element-shape/demo.html"
         }
       ]
     },
@@ -3705,6 +3754,7 @@
     "appearance",
     "aria-attribute-reflection",
     "arianotify",
+    "aspect-ratio",
     "async-clipboard",
     "attr",
     "audio",
@@ -3716,12 +3766,15 @@
     "background-clip-border-area",
     "beforeinstallprompt",
     "blocking-render",
+    "border-radius",
     "border-shape",
     "calc-size",
     "canvas-2d",
     "canvas-html",
+    "cap",
     "cascade-layers",
     "clip-path",
+    "color-mix",
     "color-scheme",
     "conic-gradients",
     "connection-allowlists",
@@ -3807,6 +3860,7 @@
     "navigator-install",
     "nesting",
     "not",
+    "object-position",
     "offscreen-canvas",
     "origin",
     "overflow-clip",
@@ -3853,6 +3907,8 @@
     "selection",
     "shadow-dom",
     "shadow-parts",
+    "shape-function",
+    "shapes-polygon-round",
     "sibling-count",
     "slot",
     "soft-navigations",
@@ -3909,6 +3965,7 @@
     "webauthn-signals",
     "webgl-multi-draw",
     "webgl2",
-    "webgpu"
+    "webgpu",
+    "where"
   ]
 }
